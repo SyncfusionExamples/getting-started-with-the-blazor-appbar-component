@@ -22,12 +22,14 @@ This sample demonstrates how to integrate and customize the Syncfusion [Blazor A
 
 ## Prerequisites
 
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
-- [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
+- [Visual Studio 2026](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
+- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+- Syncfusion Blazor packages version 35.2.12 (restored automatically from NuGet)
+- No database, LocalDB, or external service is required
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
 1. Clone the repository.
 2. Open the `MyBlazorApp.sln` solution.
@@ -40,12 +42,7 @@ This sample demonstrates how to integrate and customize the Syncfusion [Blazor A
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `MyBlazorApp` project directory:
-
-```bash
-cd MyBlazorApp
-```
-
+3. Navigate to the repository folder that contains `MyBlazorApp.csproj`.
 4. Restore project dependencies:
 
 ```bash
